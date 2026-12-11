@@ -4,7 +4,7 @@ First-year Computer Engineering and Digital Technology (CEDT) student at Chulalo
 I'm interested in data and currently learning the basics.
 
 ## 🛠️ Skills
-- Programming Languages:C++
+- Programming Languages: C++
 - Tools: Visual Studio Code, Jupyter Notebook, GitHub
 
 ## 🌱 Currently learning
