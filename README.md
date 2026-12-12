@@ -5,7 +5,7 @@ I'm interested in data and currently learning the basics.
 
 ## 🛠️ Skills
 - Programming Languages: C++
-- Tools: Visual Studio Code, Jupyter Notebook, GitHub
+- Tools: Visual Studio Code
 
 ## 🌱 Currently learning
 - Python
