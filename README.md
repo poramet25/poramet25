@@ -1,7 +1,7 @@
 # Hi, I'm Poramet 👋
 
 First-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University.
-I'm interested in data analysis and looking for a Data Analyst internship.
+I'm interested in data analysis.
 
 ## 📊 Project
 
