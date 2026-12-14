@@ -14,9 +14,9 @@ Python, pandas, Matplotlib, Claude Code (AI assistant)
 
 ## 🛠️ Skills
 
-- **Programming Languages:** Python (Basic – pandas, Matplotlib), C++
+- **Programming Languages:** Python (pandas, Matplotlib), C++
 - **Tools:** Visual Studio Code, GitHub, Jupyter Notebook
 
 ## 🌱 Currently learning
 
-- Data analysis with Python and pandas
+- Data analysis with Python
