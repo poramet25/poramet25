@@ -6,11 +6,11 @@ I'm interested in data analysis.
 ## 📊 Project
 
 **[Superstore Discount Analysis](https://github.com/poramet25/superstore-discount-analysis)**
-Python, pandas, Matplotlib, Claude (AI assistant)
+Python, pandas, Matplotlib, Claude Code (AI assistant)
 
-- Analyzed how discounts relate to profit in 9,977 retail sales records.
-- Found that discounts of 30% or more lost money on average, while discounts up to 20% were profitable.
-- Estimated that a 20% discount cap could raise profit by 47–77%, assuming other sales stay the same.
+- Analyzed 9,977 retail sales records to examine how discounts relate to losses.
+- Found that 96.8% of sales with discounts of 30% or more lost money, compared with none of the sales without a discount.
+- Estimated that a 20% discount cap could raise profit by 47–77%, assuming costs and all other sales stay the same.
 
 ## 🛠️ Skills
 
